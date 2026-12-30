@@ -8,6 +8,7 @@ public sealed class KillCounterMod : IMod
 {
     public void Initialize(ModContext context)
     {
+        context.AddTranslations("MeitouRussian");
         context.AddSystem("kills", _ => new KillCounterSystem(), SystemAnchor.AfterPart(StandardParts.Combat));
         context.AddFrame(frame => KillCounterUi.UiScale = frame.UiScale);
         context.RegisterSnapshotExtra<KillCounterSystem.Scores>("scores-v1", new PortNetwork.ViewCodec<KillCounterSystem.Scores>());

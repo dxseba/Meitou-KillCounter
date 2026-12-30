@@ -31,6 +31,6 @@ static class NativeStats
     {
         if (lead is null) return name;
         var tally = KillCounterSystem.ReadScore(lead);
-        return $"{name}     Kills {tally.Kills}     KOs {tally.Knockouts}     Limbs removed {tally.Limbs}";
+        return (global::Meitou.Localisation.Loc.Language.Code == "ru_RU" ? $"{name}     Убийств: {tally.Kills}     Нокаутов: {tally.Knockouts}     Отсечено конечностей: {tally.Limbs}" : $"{name}     Kills {tally.Kills}     KOs {tally.Knockouts}     Limbs removed {tally.Limbs}");
     }
 }

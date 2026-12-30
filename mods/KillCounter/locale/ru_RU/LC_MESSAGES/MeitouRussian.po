@@ -1,0 +1,15 @@
+msgid ""
+msgstr ""
+"Language: ru_RU\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+msgid "Show the selected fighter's confirmed totals."
+msgstr "Покажите подтверждённые итоги выбранного бойца."
+
+msgid "Select a fighter."
+msgstr "Выберите бойца."
+
+
+
+msgid "Limbs Removed"
+msgstr "Лимбы убрали"
